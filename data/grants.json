@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-09T20:16:08.262Z",
+  "lastUpdated": "2026-11-23T21:48:58.645Z",
   "sources": [
     "GrantConnect",
     "Queensland Government",
@@ -7,8 +7,8 @@
   ],
   "sourceCounts": {
     "GrantConnect": {
-      "fetched": 121,
-      "matched": 73,
+      "fetched": 125,
+      "matched": 72,
       "displayed": 18
     },
     "Queensland Government": {
@@ -22,22 +22,10 @@
       "displayed": 0
     }
   },
-  "totalFetched": 121,
-  "totalMatched": 73,
+  "totalFetched": 125,
+  "totalMatched": 72,
   "totalDisplayed": 18,
   "grants": [
-    {
-      "title": "GO8341: Modernised Multicultural Grants Program: Infrastructure for Multicultural Communities",
-      "goId": "GO8341",
-      "agency": "",
-      "category": "",
-      "closeDate": "2026-05-18T00:00:00.000Z",
-      "closeDateText": "18 May 2026",
-      "amount": "up to $41.6 million",
-      "summary": "Assessment and notification of outcomes will be divided into 2 batches. The table below identifies the cut-off dates for each batch: Batch 1 - closes 4:00 pm AEST on 18 May 2026 - ID 2025-5201 - Closed Batch 2 - closes 4:00 pm AEDT on 12 November 2026 - ID 2026-6462 - Open. The Australian Government is inviting organisations through an open competitive process to apply to deliver community infrastructure under the Infrastructure for Multicultural Communities program from 2026–27. The Infrastructure for Multicultural Communities grant opportunity provides total funding of up to $41.6 million (GST exclusive) for construction, upgrade or extension of infrastructure. You can apply for one of 3 streams of grant funding based on the type of infrastructure project and amount of grant funding you require for the project. The grant opportunity is comprised of 2 funding opportunities, called batches. You can apply for funding in one batch. Batch 1 opens on 7 April 2026 and closes on 18 May 2026. Batch 2 opens on 18 May 2026 and closes on 12 November 2026. The following groups and projects will be prioritised for funding: new and emerging multicultural communities, as defined below projects focussed on achieving positive outcomes for multicultural women, multicultural LGBTIQA+ community members, and multicultural people with a disability. Co-contributions are required towards the value of your project and the minimum amount of co funding is determined by whether you are applying as a priority group/project or other. A recording of an information session held earlier this year for this grant opportunity can be found by visiting Infrastructure for Multicultural Grant – 6 May 2026 Information Session - Meeting Recording.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=38113ae0-7343-4103-9c1a-44af8b5d125c",
-      "source": "GrantConnect"
-    },
     {
       "title": "GO8220: Saluting their Service Commemorative Grants Program 2026–27",
       "goId": "GO8220",
@@ -75,90 +63,6 @@
       "source": "GrantConnect"
     },
     {
-      "title": "GO8631: Veteran Wellbeing Grants (VWG) Program 2026-27",
-      "goId": "GO8631",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "up to $3.744 million",
-      "summary": "The Australian Government is providing funding under the VWG Program through a Targeted Competitive grants process. To be eligible to apply your organisation must be either: an ESO applying in its own right (as defined in the Grant Opportunity Guidelines), or as the lead organisation of a consortium, or a non-ESO applying as the lead member of a consortium with at least one ESO and be one of the legal entity types as outlined in the Grant Opportunity Guidelines. The Australian Government has announced a total of up to $3.744 million (GST exclusive) for the VWG Program for the 2026–27 financial year. Applications will be considered under 2 grant streams: Stream A Small Grants (up to a maximum of $50,000 per grant) and Stream B Large Grants (from $50,001 to a maximum of $200,000 per grant). There is no set proportion of the funding allocated per stream. The objectives of the VWG Program are to: maintain and improve the independence and quality of life of members of the veteran community, by providing funding for activities and projects that sustain or enhance health and social wellbeing deliver activities and projects not already provided by Australian, state, territory or local government funding to the veteran community to build future community capacity expand on existing activities and projects offered to the veteran community in new regions within Australia or in the development of new activities and projects that will be offered in more than one location raise awareness of the important issues faced by the veteran community.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=09966109-c7d1-4bfb-a5a0-6c3b6e4b87d9",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8669: Volunteer Management Activity - 2027-2031",
-      "goId": "GO8669",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The Australian Government is inviting Volunteering Australia via a restricted process to apply to deliver services under the Family and Communities Program, Volunteer Management Activity nationally from 1 January 2027 to 31 December 2031. The grant will contribute to Program 2.1.6: Volunteering and Community Connectedness under DSS Outcome 2 by funding a nationally coordinated model led by Volunteering Australia, supported by state and territory peak bodies, and targeted legal and capacity-building services. The grant opportunity is intended to strengthen community connectedness, improve inclusion and accessibility in volunteering. Funding will support the delivery of training, resources, tools, information and advisory services for volunteers and Volunteer Involving Organisations (VIOs), as well as targeted legal and capacity-building assistance. The activity will also support improved volunteer management practices, increased participation in volunteering, and greater inclusion and accessibility for diverse communities. The VMA aligns with the National Strategy for Volunteering 2023–2033 and aims to strengthen community connectedness, build organisational capability, and create a volunteering ecosystem that is responsive to the changing needs of volunteers, organisations and communities.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=9974ed3a-cfe8-432a-ae42-c390544d508b",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8372: MRFF – Indigenous Health Research Fund – 2026 Empowering Community-Controlled Research Grant Opportunity",
-      "goId": "GO8372",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The Medical Research Future Fund (MRFF) Indigenous Health Research Fund aims to improve the health of Aboriginal and Torres Strait Islander people through: Indigenous-led research practice and governance knowledge translation evidence-based structural change in Aboriginal and Torres Strait Islander health practice building on the unique knowledge, strengths and endurance of our communities, with particular reference to Country, culture and spirituality The objective of this grant opportunity is to provide a grant of financial assistance to an organisation or consortium to run an Aboriginal and Torres Strait Islander Community-Controlled program to support Aboriginal and/or Torres Strait Islander led health and medical research projects. The successful applicant is required to undertake a review, develop a Strategic Priorities Investment Plan and partner with and support Aboriginal and Torres Strait Islander health and medical research projects and researchers. This grant opportunity is being administered by NHMRC on behalf of the Australian Government Department of Health, Disability and Ageing. Further information on the Medical Research Future Fund is available from the Department of Health, Disability and Ageing's website. A list of Eligible Organisations can be found on the NHMRC List of MRFF Eligible Organisations webpage.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=4fda1ebb-adab-45ba-a351-7dd25aa0d7cd",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8163: Partnership Projects 2026",
-      "goId": "GO8163",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "Partnership Projects will support collaborations, within the Australian context, that translate research evidence into health policy and health practice, to improve health services and processes. The objectives of the Partnership Project scheme are to: • Meet the need for more effective integration of research evidence into health policy and service delivery • Create partnerships among policy makers, managers, service providers and researchers • Provide support to answer often complex and difficult questions that policy makers, managers and service providers face when making decisions and implementing policies that affect Australians’ health and health care • Be highly responsive to the priorities of government, the community and health professionals • Enable applicants to apply for funding at any time during the year to allow researchers and Partner Organisations to develop timely collaborations.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=c62ff006-74fc-44fe-bf80-934b51f3dbfd",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8677: Alcohol and Other Drugs (AOD) Peak Organisations",
-      "goId": "GO8677",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "This closed non-competitive grant opportunity will provide funding to Alcohol and Other Drug (AOD) Peak Organisations to strengthen sector leadership, capacity building and advocacy, while also enhancing national data capability through improved data collection, analysis, evaluation and reporting. The objectives of the grant opportunity are to: • improve national alignment and consistency in AOD data collection, reporting, and performance monitoring in line with the National Drug Strategy and relevant national frameworks • strengthen organisational and workforce capability across the sector • support evidence-based decision-making by increasing access, reliability, and usefulness of data for service providers, policymakers, and stakeholders • support workforce development and training, including cultural safety and embedding a lived experience (peer) workforce • support program data collection and management • enable services to leverage digital infrastructure to support connected care • commission and disseminate research and data to inform policy and monitor emerging trends and issues, and • improve cross-system partnerships and governance, including representation from people with lived experience. Note: Please see updated Grant Opportunity Guidelines published on 4 November 2026. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=e51557e0-3680-4767-b61e-545fe4b78ef7",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8650: Distinguished Fellow for Prevention and Early Intervention in Child Health",
-      "goId": "GO8650",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The Distinguished Fellow for Prevention and Early Intervention in Child Health grant opportunity aims to establish national leadership in prevention and early intervention research across child health through an investment of $5 million over five years (from 2026-27). The investment will provide leadership to support medical research into prevalent childhood conditions including obesity, cardiovascular disease, mental health conditions and disability. The grant will support the Distinguished Fellow position, Postdoctoral Fellows, Research Assistants, PhD Scholarships and associated research costs, to strengthen Australia’s capacity to generate and translate evidence that improves the health and wellbeing of children and young people. This opportunity aligns with the Intergenerational Report 2023 and National Preventative Health Strategy (2021-30) and the Government's commitment to improve health outcomes through prevention, early intervention, and evidence-based research for Australian Children. The grant opportunity will establish national leadership to advance research and translation in prevention and early intervention across these priority areas. Aims to support innovative, evidence-based approaches that reduce disease burden, improve long-term outcomes, and contribute to a more sustainable health system. The grant opportunity will also support research that addresses the prevention and early intervention needs of priority child and youth population groups who experience inequities in health outcomes. This includes Aboriginal and/or Torres Strait Islander children and young people, children and young people living in remote or rural communities, children with disability (including intellectual disability), children from culturally and linguistically diverse communities (including immigrants and refugees), and LGBTIQ+ children. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=e06c72b3-e4cc-4c3b-8205-cc8b91b4a515",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8674: National Support for Child and Youth Mental Health Program",
-      "goId": "GO8674",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "up to $32 million",
-      "summary": "This grant opportunity was initiated through the Australian Government Response to the National Mental Health Commission’s Review of Mental Health Programs and Services. The Review raised a number of issues around the delivery of child mental health programs and suggested particular benefit in bundling measures to provide more comprehensive, targeted, and integrated services and supports for this vulnerable population group. In response, the Australian Government announced it would work across portfolios to join up support for child mental health, commencing with the early years and going through to adolescence. This Grant Opportunity consists of 2 streams: • Stream 1: National Workforce Support in Child Mental Health initiative (National Workforce Centre for Child Mental Health) • Stream 2: Mental Health in Education initiative (Be You). Stream 1: National Workforce Support in Child Mental Health initiative (National Workforce Centre for Child Mental Health) This stream will provide funding of up to $32 million over four years for Emerging Minds to continue to deliver the National Workforce Centre for Child Mental Health from 1 July 2027 to 30 June 2031. Stream 2: Mental Health in Education initiative (Be You) This stream will provide funding of up to $92 million over four years for Beyond Blue to continue to deliver Be You from 1 July 2027 to 30 June 2031. Under Program 1.2: Mental Health and Suicide Prevention, the Australian Government is committed to improving the mental health and wellbeing of all Australians, including a focus on suicide prevention. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=818bc177-1db2-438e-89a1-6e350561f090",
-      "source": "GrantConnect"
-    },
-    {
       "title": "GO8637: Accelerating Electric Vehicle Charging Program",
       "goId": "GO8637",
       "agency": "",
@@ -168,6 +72,18 @@
       "amount": "",
       "summary": "The Australian Government is inviting organisations via a restricted process to apply to deliver a grant under Accelerating Electric Vehicle Charging Program. For this Grant, $33.2 million GST exclusive is available over the 2027–28 and 2028–29 financial years. Grant activities must be completed by 30 April 2029. The Accelerating Electric Vehicle Charging Program seeks to leverage the complementary strengths of Distribution Network Service Providers (DNSPs) and Charge Point Operators (CPOs) to rapidly rollout electric vehicle (EV) chargers and support the creation of a dynamic market that can meet the future needs of Australian EV drivers. The deployment of EV chargers and electrification of light vehicles is a key part of the Australian Government’s plan to rapidly decarbonise the transport sector and meet emissions reduction targets. The objectives of this program are to: support emissions reduction in the transport sector to help meet net zero targets by building confidence in Australia’s public EV charging network and supporting Australians with their choice to purchase an EV accelerate the deployment of EV chargers by leveraging the complementary strengths of DNSPs and CPOs to reduce the time and cost to connect preserve competition while filling gaps in the public EV charging network, targeting the deployment of: kerbside EV chargers that offer affordable charging for Australians without access to home-charging; and EV chargers in regional blackspots that support journeys and regional communities. To view key program documents please create a login before clicking on the ‘Grant Opportunity Documents’ button in the left-hand pane.",
       "link": "https://www.grants.gov.au/Go/Show?GoUuid=2b415bec-d992-4d2d-8e9a-bc350f895a76",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8675: National Institute for Youth Mental Health",
+      "goId": "GO8675",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The purpose of this grant opportunity is to provide funding to transform the current National Centre of Excellence in Youth Mental Health (National Centre) into a National Institute for Youth Mental Health (National Institute). This grant opportunity will support the transition from the National Centre to a National Institute with a distinct national convening role. The National Institute will convene sector perspectives, support transparent national priority setting, and translate evidence into policy and practice. It will strengthen workforce capability, supporting national approaches to youth mental health data and knowledge sharing, and lead collaboration across the national youth mental health sector. The National Institute is intended to build on, and extend beyond, the National Centre by providing greater national coordination, stronger governance, enhanced transparency and improved sector engagement. It will also increase knowledge translation capability, expand workforce development activities, improve accountability and performance monitoring and strengthen support for evidence-informed reform. Through these activities, the National Institute will support a more coordinated and responsive youth mental health system, contributing to improved mental health outcomes for young people in Australia. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=3a045915-2ecd-4528-861b-872dffcc7c4f",
       "source": "GrantConnect"
     },
     {
@@ -207,6 +123,18 @@
       "source": "GrantConnect"
     },
     {
+      "title": "GO8741: Strengthening Australia's relations with India through sport",
+      "goId": "GO8741",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The purpose of this grant opportunity is to establish the Melbourne Cobras women’s and men’s hockey teams, comprising Indian and Australian players, in Australia’s national hockey competition.The intended outcome of the grant opportunity is: support a shared high-performance sporting exchange of coaches and players between Australia and India provide new commercial opportunities in India for Australia’s high-performance sporting industry deliver community engagement activities to strengthen ties with the Indian community in Melbourne support the Government’s focus on sports diplomacy as a vehicle to build and strengthen relationships with key strategic partners",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=563b9f76-b9fe-4f84-a35f-781411fbc576",
+      "source": "GrantConnect"
+    },
+    {
       "title": "GO8662: 2026-27 Marking (First World War) Private Graves Grants Program",
       "goId": "GO8662",
       "agency": "",
@@ -240,6 +168,78 @@
       "amount": "",
       "summary": "The grant opportunity is for an organisation to deliver a project which: facilitates an understanding of the defence industry provides access to defence industry career experiences, mentoring and networking opportunities, and encourages student participation in STEM activities and/or subjects. Projects under the grant opportunity can have national reach or specifically target the workforce needs of one or more critical defence industry hubs, such as the Hunter region of NSW, Cairns in North Queensland, and Edinburgh in South Australia.",
       "link": "https://www.grants.gov.au/Go/Show?GoUuid=7063150e-fed7-4597-83c2-35155f850e69",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8736: Supporting Education in Australia: National Centre for Education Against Antisemitism",
+      "goId": "GO8736",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Australian Government is inviting an application through an ad hoc process to deliver services under Program 2.5 - Multicultural Affairs and Citizenship under Outcome 2, from 2026–27 to 2028–29. This grant opportunity has been established due to the targeted nature of the funding and the Australian Government's commitment to strengthening nationally consistent, education-based responses to antisemitism and promoting social cohesion. The purpose of the grant is to provide financial assistance to the National Centre for Education Against Antisemitism (the Centre) to establish and deliver nationally consistent and recognised education programs that helps organisations understand, identify and respond to antisemitism in workplaces and other institutional settings. The program will contribute to improved awareness, risk mitigation and social cohesion across Australia. The Centre will provide education and training across the public and private sectors, supporting government agencies, educational institutions, companies, community organisations, other non-government organisations, and employers and employees to build capability, improve awareness and respond effectively to antisemitism in workplaces. No other organisation has been established with responsibility for delivering this nationally coordinated function focused on workplaces.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=3f1ddd5d-5240-4f30-b496-73d69b7c9724",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8526: First Nations Renewable Hydrogen Engagement Fund Round 2",
+      "goId": "GO8526",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The program will support the creation of new economic opportunities including new energy supplies, access to new revenue streams, local contracting and procurement as well as employment and training opportunities for First Nations communities located near the sites of proposed large-scale renewable hydrogen production projects. The First Nations Renewable Hydrogen Engagement Fund Round 2 will run from 2026-27 to 2027-28. The intended outcomes of the grant opportunity are: increased capacity of Aboriginal and Torres Strait Islander communities and organisations to engage with the renewable hydrogen industry the perspectives, culture and traditions of First Nations have informed the development of Australia’s first large-scale renewable hydrogen projects.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=b85359d3-5c68-411b-b375-880c06007ae1",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8687: Maitri Grant Program 2026-27",
+      "goId": "GO8687",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "Through a program of impactful and innovative projects, the Centre for Australia-India Relations intends to achieve the following outcomes: § stronger Australian business awareness of, and capability to engage with, economic opportunities in India § deeper public understanding of India and a wider pool of experts offering policy solutions relevant to the Australia-India relationship § greater recognition of the contribution of diverse Indian-Australian communities to our national story § stronger arts, cultural and sporting connections between Australia and India The Centre is seeking to fund projects that will: § drive new areas of business engagement between Australia and India in sectors outlined in A New Roadmap for Australia's Economic Engagement with India, including the four superhighways of growth and other key priorities: o clean energy technology o initiatives that promote education and skills o maximising agribusiness opportunities under the Australian-India Economic Cooperation and Trade Agreement (AI-ECTA) o initiatives that will promote tourism from India to Australia and major events tourism o projects that bolster the capacity to increase two-way investment o identify and provide education and opportunities for businesses without mature existing channels for market access, including SMEs and First Nations businesses o activities that support sports collaboration to generate economic engagement and align with the India-Australia Roadmap for Sports Collaboration § deliver high impact cultural, and people to people projects, activities and exchanges that may: o build India capability at major Australian cultural institutions o leverage the Audiovisual Co-production agreement o deepen public understanding of India and offer strategic policy options for the Australia-India bilateral relationship o harness diaspora influence to promote the Australian Indian relationship.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=64eb6399-8ec7-41a2-9f6c-d7b0af409474",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8717: Virtus Media grant program - Round 1",
+      "goId": "GO8717",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Australian Government is inviting eligible organisations through a targeted competitive process to apply for funding under the Virtus Media grant program – Round 1 grant opportunity. The grant opportunity forms part of the Department of Social Services’ Program 2 Families and Communities and will run from 2026–27 to 2027–28. The program is a primary prevention initiative under the National Plan to End Violence against Women and Children 2022–2032. It seeks to counter harmful narratives circulating through digital media and promote healthy masculinities and respectful attitudes and behaviours among boys and young men. The grant opportunity will support organisations to deliver coordinated primary prevention activities online that effectively engage boys and young men and promote healthy masculinities, respectful relationships, gender equality, consent, wellbeing and help-seeking behaviours. Online engagement may be supported by education and other activities that reinforce these messages. Activities may include identifying, recruiting and supporting content creators; developing digital content; engaging parents, carers and other influential adults; supporting boys and young men to recognise, critically engage with and challenge harmful online content; and collecting audience insights to improve prevention messaging and activities.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=da7648bd-4ee2-46f7-ac09-4e3add87a85d",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8673: Cancer Australia Research Initiative Targeted Call for Research: Liver Cancer Prevention and Early Detection 2026",
+      "goId": "GO8673",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "Cancer Australia established the Cancer Australia Research Initiative (CARI) to reflect the contemporary cancer research landscape and ensure alignment with the Australian Cancer Plan to fund cancer research in areas of unmet and emerging need. CARI is directed by Cancer Australia, jointly funded by Cancer Australia and NHMRC and designed in accordance with the NHMRC’s Targeted Calls for Research (TCR) model. CARI is delivered annually as a series of one-time grant opportunities, which commenced in 2025. Proposals will be asked to demonstrate translational potential and build capacity in the cancer research workforce, including through opportunities for early to mid-career researchers. This grant opportunity aims to support research that improves early identification of people at increased risk of liver cancer and effectively translates that risk identification into timely, equitable and evidence-based care pathways, to reduce the incidence and impact of liver cancer in Australia. Proposals should address at least one of the following research areas: • Identification of people at increased risk of primary liver cancer. • Risk stratification and prediction, including development or evaluation of tools and other data driven approaches to better define who is at highest risk and when intervention is warranted. • Translation of risk identification into intervention, including referral pathways for high-risk cohorts, shared care models, and system level mechanisms that support timely, effective and systematic surveillance and management. • Identification of health system and service level barriers and enablers to effective liver cancer risk identification and risk management (including surveillance). • Developing equitable, culturally safe, and community-led approaches to identifying, managing, and communicating liver cancer risk among priority population groups, with a focus on reducing stigma and access barriers.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=ceec7e37-6941-4511-89c7-b6d0c6e5f092",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8692: 2027 Supporting People with Cancer",
+      "goId": "GO8692",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "Supporting People with Cancer (SPWC) is an annual grant program that funds community and Aboriginal and Torres Strait Islander organisations to deliver projects that reduce the impact of cancer on communities and provide better support for people affected by cancer. In alignment with the strategic objectives of the Australian Cancer Plan (the Plan), SPWC has a strong focus on achieving equity in cancer outcomes for Aboriginal and Torres Strait Islander people. The 2027 grant opportunity will prioritise activities that focus on improving outcomes for children and AYA with cancer, in alignment with the Childhood and AYA Cancer Roadmap, Supportive Care Priority 3: “Provision of tailored and appropriate optimal and supportive care guidance for children, AYA and their families in priority populations, including Aboriginal and Torres Strait Islander people, people from CALD backgrounds, people living in lower socioeconomic groups, and people living in rural and remote areas.” For the 2027 SPWC grant opportunity, at least $480,000 (GST exclusive) in grant funding is available. The minimum grant amount is $50,000 (GST excl.), and the maximum is $120,000 (GST excl.). The minimum grant period is one year, and the maximum grant period is three years.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=bac8ed6c-aa13-45be-b108-6b2271a7afad",
       "source": "GrantConnect"
     }
   ]
