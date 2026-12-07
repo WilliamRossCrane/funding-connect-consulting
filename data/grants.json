@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23T21:48:58.645Z",
+  "lastUpdated": "2026-12-07T23:27:17.001Z",
   "sources": [
     "GrantConnect",
     "Queensland Government",
@@ -7,7 +7,7 @@
   ],
   "sourceCounts": {
     "GrantConnect": {
-      "fetched": 125,
+      "fetched": 123,
       "matched": 72,
       "displayed": 18
     },
@@ -22,7 +22,7 @@
       "displayed": 0
     }
   },
-  "totalFetched": 125,
+  "totalFetched": 123,
   "totalMatched": 72,
   "totalDisplayed": 18,
   "grants": [
@@ -63,138 +63,6 @@
       "source": "GrantConnect"
     },
     {
-      "title": "GO8637: Accelerating Electric Vehicle Charging Program",
-      "goId": "GO8637",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The Australian Government is inviting organisations via a restricted process to apply to deliver a grant under Accelerating Electric Vehicle Charging Program. For this Grant, $33.2 million GST exclusive is available over the 2027–28 and 2028–29 financial years. Grant activities must be completed by 30 April 2029. The Accelerating Electric Vehicle Charging Program seeks to leverage the complementary strengths of Distribution Network Service Providers (DNSPs) and Charge Point Operators (CPOs) to rapidly rollout electric vehicle (EV) chargers and support the creation of a dynamic market that can meet the future needs of Australian EV drivers. The deployment of EV chargers and electrification of light vehicles is a key part of the Australian Government’s plan to rapidly decarbonise the transport sector and meet emissions reduction targets. The objectives of this program are to: support emissions reduction in the transport sector to help meet net zero targets by building confidence in Australia’s public EV charging network and supporting Australians with their choice to purchase an EV accelerate the deployment of EV chargers by leveraging the complementary strengths of DNSPs and CPOs to reduce the time and cost to connect preserve competition while filling gaps in the public EV charging network, targeting the deployment of: kerbside EV chargers that offer affordable charging for Australians without access to home-charging; and EV chargers in regional blackspots that support journeys and regional communities. To view key program documents please create a login before clicking on the ‘Grant Opportunity Documents’ button in the left-hand pane.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=2b415bec-d992-4d2d-8e9a-bc350f895a76",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8675: National Institute for Youth Mental Health",
-      "goId": "GO8675",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The purpose of this grant opportunity is to provide funding to transform the current National Centre of Excellence in Youth Mental Health (National Centre) into a National Institute for Youth Mental Health (National Institute). This grant opportunity will support the transition from the National Centre to a National Institute with a distinct national convening role. The National Institute will convene sector perspectives, support transparent national priority setting, and translate evidence into policy and practice. It will strengthen workforce capability, supporting national approaches to youth mental health data and knowledge sharing, and lead collaboration across the national youth mental health sector. The National Institute is intended to build on, and extend beyond, the National Centre by providing greater national coordination, stronger governance, enhanced transparency and improved sector engagement. It will also increase knowledge translation capability, expand workforce development activities, improve accountability and performance monitoring and strengthen support for evidence-informed reform. Through these activities, the National Institute will support a more coordinated and responsive youth mental health system, contributing to improved mental health outcomes for young people in Australia. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=3a045915-2ecd-4528-861b-872dffcc7c4f",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8502: Support at Home Thin Markets 2026-27 (Round 3)",
-      "goId": "GO8502",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The Support at Home Thin Markets 2026-27 (Round 3) Grant Opportunity provides flexible funding to eligible Support at Home providers that deliver aged care services in thin markets. This grant opportunity is the third funding round under the Support at Home Thin Markets Grant program. Providers that received funding in Round 1 (GO7600) and/or Round 2 (GO7988) may also apply in Round 3. Providers that deliver rural and remote services in Modified Monash areas 3 to 7, or that deliver specialised services in any region, may be eligible to apply. This grant opportunity has two streams: • Stream One: Rural, remote and specialised services • Stream Two: Aboriginal and Torres Strait Islander services. Providers may apply for either Stream One OR Stream Two. Some grant applicants may require a valid Specialisation Verification for aged care services. As gathering the necessary documents can be time consuming, we encourage applicants to plan ahead. Note: Please see updated Frequently Asked Questions - Version 2 - published on 9 September 2026. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=cd563326-0c8a-4b8e-85db-5b720826fc86",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8696: Indigenous Visual Arts Industry Support program, Closed Non-Competitive Grant Round 2027",
-      "goId": "GO8696",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "Funding will be provided to organisations for activities that best contribute to delivery of the following Program outcomes: a professional, viable and ethical Indigenous visual arts industry that features strong participation by, and provides economic opportunities for, Aboriginal and Torres Strait Islander people the continued production, exhibition, critique, purchase and collection of Indigenous visual art.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=71c6585b-c40d-45a5-9772-5539176386e9",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8697: Indigenous Visual Arts Industry Support program, Open Competitive Grant Round 2027",
-      "goId": "GO8697",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "Funding will be provided to organisations for activities that best contribute to delivery of the following Program outcomes: a professional, viable and ethical Indigenous visual arts industry that features strong participation by, and provides economic opportunities for, Aboriginal and Torres Strait Islander people the continued production, exhibition, critique, purchase and collection of Indigenous visual art.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=a87bf9c3-31bd-4182-b4d8-00bf9230dcb4",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8741: Strengthening Australia's relations with India through sport",
-      "goId": "GO8741",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The purpose of this grant opportunity is to establish the Melbourne Cobras women’s and men’s hockey teams, comprising Indian and Australian players, in Australia’s national hockey competition.The intended outcome of the grant opportunity is: support a shared high-performance sporting exchange of coaches and players between Australia and India provide new commercial opportunities in India for Australia’s high-performance sporting industry deliver community engagement activities to strengthen ties with the Indian community in Melbourne support the Government’s focus on sports diplomacy as a vehicle to build and strengthen relationships with key strategic partners",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=563b9f76-b9fe-4f84-a35f-781411fbc576",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8662: 2026-27 Marking (First World War) Private Graves Grants Program",
-      "goId": "GO8662",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "up to $620",
-      "summary": "Throughout Australia, individuals and groups are working to identify private unmarked graves of First World War veterans and marking these graves to recognise their service. This Marking (First World War) Private Graves Grants (MPG) Program contributes to the cost of establishing a grave marker on currently unmarked private graves. The MPG Program provides one-off funding of up to $620 per grave to assist with the purchase of a grave marker for unmarked private graves of veterans of the First World War. You can seek funding for up to 10 grave markers in each individual application, and you may only submit a maximum of 2 applications. The objective of the grant opportunity is to contribute to community recognition of the service and sacrifice of service personnel in the First World War. It does this by providing funding to contribute to the cost of establishing a grave marker on currently unmarked private graves. The intended outcome of the MPG Program is to mark private graves of veterans of the First World War so as to: enable community recognition of service preserve and add to the knowledge of, or provide information about, Australia’s wartime heritage.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=b7042f53-2b38-47a1-adfc-eb89ae87c3c9",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8642: Indigenous Ranger Biosecurity Program - Ranger Capability Building Grants - Round 4",
-      "goId": "GO8642",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The Australian Government is inviting applications from Indigenous Ranger organisations with current fee-for-service contracts with the Department of Agriculture, Fisheries and Forestry (the department), via a restricted process, to apply for a grant under the Ranger Capability Building Grants Program, Round 4. For this grant, $5 million (GST exclusive) is available over the 2026–27 and 2027–28 financial years. Grant agreements will be up to 2 years in length. The Indigenous Ranger Biosecurity Program helps protect Australia’s $100 billion agriculture industries by partnering with Indigenous Rangers to provide vital surveillance needed for the early detection of biosecurity threats across northern Australia. The intended outcomes of the grant program are: Increased capacity of Indigenous Rangers to undertake current and future biosecurity fee-for-service activities for the department. Improved quality of biosecurity surveillance data and reporting. Increased community awareness of high-risk pests and diseases. Improved work health and safety for Indigenous Rangers in remote areas. Increased skills and capability of Indigenous Rangers to enhance their career pathways. Create a career pathway for Rangers with specialist skills in biosecurity. Facilitate Indigenous-led leadership, mentoring and training for rangers in pests and diseases and surveillance technique. Support achievement of place-based biosecurity objectives of traditional owners. Assist in integration of traditional First Nations environmental practices into biosecurity monitoring and surveillance.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=6ebfcadf-841b-4ff6-a175-bfb8c189095b",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8646: Schools Pathways Program Round 2",
-      "goId": "GO8646",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The grant opportunity is for an organisation to deliver a project which: facilitates an understanding of the defence industry provides access to defence industry career experiences, mentoring and networking opportunities, and encourages student participation in STEM activities and/or subjects. Projects under the grant opportunity can have national reach or specifically target the workforce needs of one or more critical defence industry hubs, such as the Hunter region of NSW, Cairns in North Queensland, and Edinburgh in South Australia.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=7063150e-fed7-4597-83c2-35155f850e69",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8736: Supporting Education in Australia: National Centre for Education Against Antisemitism",
-      "goId": "GO8736",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The Australian Government is inviting an application through an ad hoc process to deliver services under Program 2.5 - Multicultural Affairs and Citizenship under Outcome 2, from 2026–27 to 2028–29. This grant opportunity has been established due to the targeted nature of the funding and the Australian Government's commitment to strengthening nationally consistent, education-based responses to antisemitism and promoting social cohesion. The purpose of the grant is to provide financial assistance to the National Centre for Education Against Antisemitism (the Centre) to establish and deliver nationally consistent and recognised education programs that helps organisations understand, identify and respond to antisemitism in workplaces and other institutional settings. The program will contribute to improved awareness, risk mitigation and social cohesion across Australia. The Centre will provide education and training across the public and private sectors, supporting government agencies, educational institutions, companies, community organisations, other non-government organisations, and employers and employees to build capability, improve awareness and respond effectively to antisemitism in workplaces. No other organisation has been established with responsibility for delivering this nationally coordinated function focused on workplaces.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=3f1ddd5d-5240-4f30-b496-73d69b7c9724",
-      "source": "GrantConnect"
-    },
-    {
-      "title": "GO8526: First Nations Renewable Hydrogen Engagement Fund Round 2",
-      "goId": "GO8526",
-      "agency": "",
-      "category": "",
-      "closeDate": "",
-      "closeDateText": "",
-      "amount": "",
-      "summary": "The program will support the creation of new economic opportunities including new energy supplies, access to new revenue streams, local contracting and procurement as well as employment and training opportunities for First Nations communities located near the sites of proposed large-scale renewable hydrogen production projects. The First Nations Renewable Hydrogen Engagement Fund Round 2 will run from 2026-27 to 2027-28. The intended outcomes of the grant opportunity are: increased capacity of Aboriginal and Torres Strait Islander communities and organisations to engage with the renewable hydrogen industry the perspectives, culture and traditions of First Nations have informed the development of Australia’s first large-scale renewable hydrogen projects.",
-      "link": "https://www.grants.gov.au/Go/Show?GoUuid=b85359d3-5c68-411b-b375-880c06007ae1",
-      "source": "GrantConnect"
-    },
-    {
       "title": "GO8687: Maitri Grant Program 2026-27",
       "goId": "GO8687",
       "agency": "",
@@ -207,6 +75,42 @@
       "source": "GrantConnect"
     },
     {
+      "title": "GO8698: Strengthening Community Safety: Bondi Beach Security Enhancements Program",
+      "goId": "GO8698",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Strengthening Community Safety: Bondi Beach Security Enhancements Program (the program) will run over three financial years from 2026–27 to 2028–29. Bondi Beach was the site of a terrorist attack on 14 December 2025. This funding will support Waverley Council to implement measures to mitigate further attacks or risks in and around the Bondi Beach precinct. The objective of the program is to expand and improve security infrastructure in and around the Bondi Beach precinct in the Waverley Council area. The intended outcomes of the program are to support Waverley Council to: strengthen security and crime prevention by deterring crime and aiding investigations in and around the Bondi Beach precinct improve safety in and around the Bondi Beach precinct increase feelings of community safety in and around the Bondi Beach precinct. This grant opportunity uses a closed non-competitive selection process. Eligible applicants will be invited to apply.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=f8207128-969d-46e7-a60b-7f05fe1c52a2",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8711: Indigenous Health Workforce Traineeship (IHWT) Program",
+      "goId": "GO8711",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Indigenous Health Workforce (IHWT) program supports the Australian Government’s coordinated efforts to improve Aboriginal and Torres Strait Islander people’s health outcomes by ensuring that Aboriginal and Torres Strait Islander people have access to culturally appropriate health care services. The IHWT program aims to ensure that the health workforce providing these services has the capability and skills to meet the health care needs of Aboriginal and Torres Strait Islander people. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=6de9caa3-e74f-43d2-930c-9960f63898b2",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8710: Puggy Hunter Memorial Scholarship Program",
+      "goId": "GO8710",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "This grant opportunity combines the Puggy Hunter Memorial Scholarship Scheme and the Indigenous Health Scholarship Program into the Puggy Hunter Memorial Scholarship Program (PHMSP). This program provides financial assistance to Aboriginal and Torres Strait Islander students undertaking entry-level health-related qualifications at a university, higher education provider, or Registered Training Organisation (RTO) in order to build the Aboriginal and Torres Strait Islander health workforce. The grant encourages students to complete their studies with a focus on building the regional, rural and remote Aboriginal and Torres Strait Islander health workforce. This grant opportunity will be funded under three Activities: • Activity 1: Puggy Hunter Memorial Scholarship Scheme (PHMSS) • Activity 2: Indigenous Health Scholarship Program (IHSP) • Activity 3: Administration To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=a19d9bd7-5310-4027-9482-34cdcaddbabf",
+      "source": "GrantConnect"
+    },
+    {
       "title": "GO8717: Virtus Media grant program - Round 1",
       "goId": "GO8717",
       "agency": "",
@@ -216,6 +120,18 @@
       "amount": "",
       "summary": "The Australian Government is inviting eligible organisations through a targeted competitive process to apply for funding under the Virtus Media grant program – Round 1 grant opportunity. The grant opportunity forms part of the Department of Social Services’ Program 2 Families and Communities and will run from 2026–27 to 2027–28. The program is a primary prevention initiative under the National Plan to End Violence against Women and Children 2022–2032. It seeks to counter harmful narratives circulating through digital media and promote healthy masculinities and respectful attitudes and behaviours among boys and young men. The grant opportunity will support organisations to deliver coordinated primary prevention activities online that effectively engage boys and young men and promote healthy masculinities, respectful relationships, gender equality, consent, wellbeing and help-seeking behaviours. Online engagement may be supported by education and other activities that reinforce these messages. Activities may include identifying, recruiting and supporting content creators; developing digital content; engaging parents, carers and other influential adults; supporting boys and young men to recognise, critically engage with and challenge harmful online content; and collecting audience insights to improve prevention messaging and activities.",
       "link": "https://www.grants.gov.au/Go/Show?GoUuid=da7648bd-4ee2-46f7-ac09-4e3add87a85d",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8732: Remote Youth Mental Health and Wellbeing Services",
+      "goId": "GO8732",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Remote Youth Mental Health and Wellbeing Services Program forms part of the Mental Health and Suicide Prevention Program 1.2 and supports the Australian Government’s commitment to improving mental health and suicide prevention outcomes through more equitable access to services. The grant opportunity will fund the National Aboriginal Community Controlled Health Organisation (NACCHO) to oversee and broker the delivery of holistic, multidisciplinary mental health and wellbeing services for young people, particularly Aboriginal and Torres Strait Islander young people, through its affiliate members and network of Aboriginal Community Controlled Health Services (ACCHSs). Services will be established in remote communities classified as Modified Monash 6-7. The program will support culturally safe, community-controlled and led care addressing mental health and social and emotional wellbeing, physical and sexual health, alcohol and other drug use, and work and study engagement. It aims to improve access to culturally responsive primary mental health care, strengthen social and emotional wellbeing, increase mental health awareness and empower communities to promote youth mental health and wellbeing. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=5c30a228-ff0a-4be8-a005-0c82da4812f1",
       "source": "GrantConnect"
     },
     {
@@ -240,6 +156,90 @@
       "amount": "",
       "summary": "Supporting People with Cancer (SPWC) is an annual grant program that funds community and Aboriginal and Torres Strait Islander organisations to deliver projects that reduce the impact of cancer on communities and provide better support for people affected by cancer. In alignment with the strategic objectives of the Australian Cancer Plan (the Plan), SPWC has a strong focus on achieving equity in cancer outcomes for Aboriginal and Torres Strait Islander people. The 2027 grant opportunity will prioritise activities that focus on improving outcomes for children and AYA with cancer, in alignment with the Childhood and AYA Cancer Roadmap, Supportive Care Priority 3: “Provision of tailored and appropriate optimal and supportive care guidance for children, AYA and their families in priority populations, including Aboriginal and Torres Strait Islander people, people from CALD backgrounds, people living in lower socioeconomic groups, and people living in rural and remote areas.” For the 2027 SPWC grant opportunity, at least $480,000 (GST exclusive) in grant funding is available. The minimum grant amount is $50,000 (GST excl.), and the maximum is $120,000 (GST excl.). The minimum grant period is one year, and the maximum grant period is three years.",
       "link": "https://www.grants.gov.au/Go/Show?GoUuid=bac8ed6c-aa13-45be-b108-6b2271a7afad",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO7926: General Practice Incentive Fund",
+      "goId": "GO7926",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Primary Health Networks (PHN) Program General Practice Incentive Fund (GPIF) grant opportunity (the grant opportunity) will enable the design and implementation of health care services in communities where primary care and related service systems: fail are at imminent risk of failure, or are characterised by ongoing instability. The department will identify intervention sites for where the grant opportunity may be targeted. Once a site is identified, the Decision Maker will agree for the relevant PHN to be invited to the grant opportunity. The site identification process includes consultation with relevant jurisdictions (state and territory governments). It will consider information available to the department regarding community impact of service instability or failure. The PHN and/or Rural Workforce Agency (RWA) specific to the identified site may also be consulted to understand local issues. Phase 1: Planning/co-design PHN undertakes consultation with relevant stakeholders for planning and co-design of a service system recovery plan (SSRP). Phase 2: Implementation Implement and evaluate approved SSRP activities. Funding for implementation activities will be determined through assessment of applications (i.e. SSRPs submitted according to the Application Form). Note: Please refer to the most recent version of the Grant Opportunity Guidelines published on 22 September 2026. To view the grant opportunity documents, please select the red \"Grant Opportunity Documents\" button on the left-hand side.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=e766d4bd-7e28-41ad-a5c5-b67091200253",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8770: Environmental Legal Services Program",
+      "goId": "GO8770",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Environmental Legal Services Program provides legal assistance services, education and information to members of the community seeking to protect Australia’s environmental outcomes and cultural heritage. In line with the NSFLA and the National Access to Justice Partnership (NAJP), the objectives of the program are to: • deliver client-centric legal assistance services that consider people’s legal needs and capabilities, focusing resources towards areas of greatest legal need • ensure legal assistance services are high-quality, timely and delivered in a culturally appropriate manner • support organisational capacity and capability building to ensure effective responses to evolving service demand • empower people and communities to understand and assert their legal rights and responsibilities. The program supports Aboriginal and Torres Strait Islander peoples through delivering legal assistance services that are consistent with self-determination, as outlined in the NSFLA, aiming to: • improve access to justice outcomes for Aboriginal and Torres Strait Islander peoples • empower Aboriginal and Torres Strait Islander peoples’ self-determined access to justice. The intended outcomes of the program are to: • support a nationally integrated, efficient, effective and appropriate legal assistance sector • ensure the justice system remains accessible to people experiencing disadvantage • improve access to legal assistance and information for matters that have broad environmental significance or involve significant environmental issues in law. This grant opportunity will run over 4 years from 1 July 2026 to 30 June 2030. This grant will be administered by the Community Grants Hub on behalf of the Attorney-General’s Department.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=43ab459b-26fa-4cfe-be89-1fcf2969ef87",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8634: 2027 ACCN Grants Program - Networked Cancer Care",
+      "goId": "GO8634",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "up to $250,000",
+      "summary": "The 2027 ACCN Grants Program - Networked Cancer Care grant opportunity supports regional, rural and remote cancer services to develop, test, adapt and implement networked approaches that improve equity of access to cancer care. The grant opportunity will support establishment and demonstration projects led by eligible regional, rural or remote cancer services in partnership with other cancer services, including at least one larger cancer service. Projects must address an identified equity or access need and demonstrate how project partners will work together through a networked approach to cancer care. The grant opportunity aims to strengthen coordination, referral pathways, shared expertise, workforce collaboration and knowledge transfer between cancer services. It will generate evidence and implementation lessons to support sustainable networked approaches to cancer care. A minimum funding pool of $1 million is available, with grants of up to $250,000. Projects will be delivered from 1 July 2027 to 30 June 2028. The grant opportunity supports activation of the Australian Comprehensive Cancer Network (ACCN) and aligns with priorities in the Australian Cancer Plan.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=b9dcd555-b13c-4c69-a2bd-4f3fa5c0e113",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8628: Australian Jewish Community Priority Projects Grant",
+      "goId": "GO8628",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Australian Jewish Community Priority Projects Grant opportunity will fund initiatives that combat prejudice and promote understanding, tolerance and respect between Australian Jewish communities and other cultural, ethnic and religious groups, and that support Australian Jewish communities to participate in cultural, religious and civic life free from discrimination and hatred. The objectives of the grant opportunity are to: support opportunities that promote understanding, tolerance and respectful engagement between Australian Jewish communities and other racial, ethnic and religious groups combat prejudice that leads to racial discrimination and promote understanding, tolerance and friendship between Australian Jewish communities and other racial, ethnic and religious groups, through activities in the fields of teaching, education, culture and information enable members of Australian Jewish communities to practise their religion and enjoy their culture in community with other members of their group safely support community members to participate in cultural and religious traditions through activities that strengthen connection and inclusion support activities that promote community connection, social cohesion and recovery following the antisemitic Bondi terrorist attack, including through opportunities for cultural, religious and civic participation improve access to appropriate mental health support for community members affected by the antisemitic Bondi terrorist attack. This includes activities that assist community members to recognise when professional mental health treatment or support may be required and engagement of appropriately qualified mental health professionals to improve awareness of available mental health services and pathways to care improve access to appropriate support for community members affected by the antisemitic Bondi terrorist attack. Projects must be no longer than 12 months and be completed by 31 March 2028.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=0488d8fe-efcd-432c-8f89-ec68e74f3ad7",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8565: The Prime Minister's Prizes for Science 2027 - Aboriginal and Torres Strait Islander Knowledge Systems Prize",
+      "goId": "GO8565",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Prime Minister’s Prizes for Science are Australia’s most prestigious awards for achievements in: scientific research and research-based innovation the practice of Aboriginal and Torres Strait Islander knowledge systems excellence in science teaching. The Prime Minister’s Prizes for Science expects to award approximately $1.4 million each year (2027, 2028 and 2029), noting the total funding awarded in any year may vary if more than one recipient is awarded a prize, for achievements across 3 prize categories: the Science Prizes the Science Teaching Prizes the Aboriginal and Torres Strait Islander Knowledge Systems Prize. The Knowledge Systems Prize celebrates Aboriginal and Torres Strait Islander-led projects that benefit Australian Indigenous peoples, communities or place, and contribute to solving a significant challenge through the practice and preservation of Aboriginal and Torres Strait Islander knowledge systems. Information on the other prizes can be found on the Science page and Science Teaching page. We particularly encourage the nomination of candidates from diverse backgrounds and of all gender identities. There are 3 nomination types available for this prize: Individual; Team; and Community Groups. The prize recipient receives a medallion, lapel pin, award certificate and prize money. Where we award the prize to a team, each member will receive a medallion, lapel pin, award certificate and an equal portion of the prize money. Where we award the prize to a community group (up to 4 representatives), the group will receive a medallion, lapel pin, award certificate and the prize money will be awarded to the community group. The Minister may approve more than one recipient for the Aboriginal and Torres Strait Islander Knowledge Systems Prize, subject to the availability of grant funds. We may recognise highly ranked nominees through the awarding of highly commended certificates.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=4aaf8d7a-8e9c-43c6-99ce-7660edc14220",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8563: The Prime Minister's Prizes for Science 2027 - Science Prizes",
+      "goId": "GO8563",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Prime Minister’s Prizes for Science are Australia’s most prestigious awards for achievements in: scientific research and research-based innovation the practice of Aboriginal and Torres Strait Islander knowledge systems excellence in science teaching. The Prime Minister’s Prizes for Science expects to award approximately $1.4 million each year (2027, 2028 and 2029), noting the total funding awarded in any year may vary if more than one recipient is awarded a prize, for achievements across 3 prize categories: the Science Prizes the Science Teaching Prizes the Aboriginal and Torres Strait Islander Knowledge Systems Prize. We particularly encourage the nomination of candidates from diverse backgrounds and of all gender identities. There are 5 science prizes for science and innovation: Prime Minister’s Prize for Science ($250,000) Prime Minister’s Prize for Innovation ($250,000) Malcolm McIntosh Prize for Physical Scientist of the Year ($50,000) Frank Fenner Prize for Life Scientist of the Year ($50,000) Prize for New Innovators ($50,000) Each prize recipient receives a medallion, lapel pin, prize money as described above and an award certificate. Where the prize is awarded to a team, each member will receive a medallion, lapel pin, award certificate and an equal portion of the prize money. The Minister may approve more than one recipient for each Science Prize, subject to the availability of grant funds. We may recognise highly ranked nominees through the awarding of highly commended certificates.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=c15722ff-bbfd-4358-b250-6b713e73174c",
+      "source": "GrantConnect"
+    },
+    {
+      "title": "GO8564: The Prime Minister's Prizes for Science 2027 - Science Teaching Prizes",
+      "goId": "GO8564",
+      "agency": "",
+      "category": "",
+      "closeDate": "",
+      "closeDateText": "",
+      "amount": "",
+      "summary": "The Prime Minister’s Prizes for Science are Australia’s most prestigious awards for achievements in: scientific research and research-based innovation the practice of Aboriginal and Torres Strait Islander knowledge systems excellence in science teaching. The Prime Minister’s Prizes for Science expects to award approximately $1.4 million each year (2027, 2028 and 2029), noting the total funding awarded in any year may vary if more than one recipient is awarded a prize, for achievements across 3 prize categories: categories: the Science Prizes the Science Teaching Prizes the Aboriginal and Torres Strait Islander Knowledge Systems Prize. Information on the other prizes can be found on the Science and the Aboriginal and Torres Strait Islander Knowledge Systems pages. We particularly encourage the nomination of candidates from diverse backgrounds and of all gender identities. There are 2 science teaching prizes: Prime Minister’s Prize for Excellence in Science Teaching in Primary Schools ($250,000) Prime Minister’s Prize for Excellence in Science Teaching in Secondary Schools ($250,000) Each prize recipient receives a medallion, lapel pin, prize money as described above and an award certificate. The Minister may approve more than one recipient for each Science Teaching Prize, subject to the availability of grant funds. We may recognise highly ranked nominees through the awarding of highly commended certificates.",
+      "link": "https://www.grants.gov.au/Go/Show?GoUuid=fd726156-b35b-4cd0-9371-3518ebbfbdd2",
       "source": "GrantConnect"
     }
   ]
